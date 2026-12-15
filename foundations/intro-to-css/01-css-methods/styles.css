@@ -1,0 +1,10 @@
+
+
+div{
+color: white;
+background-color: red;
+font-size: 32px; 
+ /* i want to make this center aligned, and bold */
+text-align: center;
+font-weight: bold;
+}
