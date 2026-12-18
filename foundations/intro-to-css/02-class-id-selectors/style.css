@@ -1,1 +1,30 @@
-/* Add CSS Styling */
+.ancestor1 {
+  background-color: #b8b9f6;
+  font-size: 32px;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#descendant1 {
+  font-weight: bold;
+  color: lab(32.3% 79.2 -107.86);
+  font-size: 42px;
+}
+
+.ancestor2 {
+  background-color: #ffc0cb;
+  font-size: 48px;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#descendant2 {
+  font-style: italic;
+  font-weight: bold;
+  font-size: 48px;
+  background-color: #90ee90;
+}
+
+.ancestor3 {
+  background-color: hsl(350, 100%, 88%);
+  font-size: 32px;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
